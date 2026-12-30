@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/VoltLedger.Application/VoltLedger.Application.csproj" />
+    <Project Path="src/VoltLedger.ConsoleApp/VoltLedger.ConsoleApp.csproj" />
+    <Project Path="src/VoltLedger.Infrastructure/VoltLedger.Infrastructure.csproj" />
+    <Project Path="src/VoltLedger.Tests/VoltLedger.Tests.csproj" />
+  </Folder>
+  <Folder Name="/src/VoltLedger.Domain/">
+    <Project Path="src/VoltLedger.Domain/VoltLedger.Domain.csproj" />
+  </Folder>
+</Solution>
